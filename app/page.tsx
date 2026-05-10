@@ -191,8 +191,8 @@ function Install() {
 
       <h3>4. Give it enough memory</h3>
       <p>
-        The pack needs at least <strong>4 GB of RAM</strong> to run smoothly.
-        After install, open the instance, click the settings gear:
+        The pack needs at least <strong>5.5 GB of RAM</strong> to run
+        smoothly. After install, open the instance, click the settings gear:
       </p>
       <figure className="my-3 overflow-hidden rounded-lg border border-amber-400/20">
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -205,13 +205,13 @@ function Install() {
       <p>
         Go to <code>Java and memory</code> →{" "}
         <code>Custom memory allocation</code> → set it to{" "}
-        <strong>4096 MB</strong> (or higher if you have RAM to spare):
+        <strong>5888 MB</strong> (or higher if you have RAM to spare):
       </p>
       <figure className="my-3 overflow-hidden rounded-lg border border-amber-400/20">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/modrinth-memory.png"
-          alt="Java and memory settings with 4096 MB allocated"
+          alt="Java and memory settings with 5888 MB allocated"
           className="block w-full"
         />
       </figure>
@@ -521,7 +521,7 @@ function Troubleshooting() {
       <p>
         Almost always a Java version issue. The pack needs <code>Java 17</code>{" "}
         or higher. In Modrinth App: Instance → Options → Java &amp; Memory →
-        set Java path to a Java 17 install. Memory: 6–8 GB recommended.
+        set Java path to a Java 17 install. Memory: 5.5–8 GB recommended.
       </p>
 
       <h3>Low FPS</h3>

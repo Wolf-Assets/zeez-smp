@@ -11,54 +11,54 @@ html {
 
 html,
 body {
-  background: #0c0a07;
-  color: #ffffff;
+  background: #fbf7ef;
+  color: #2a241a;
 }
 
 body {
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
   min-height: 100vh;
+  color-scheme: light;
 }
 
 .prose-guide {
   line-height: 1.7;
-  color: #ffffff;
 }
 
 .prose-guide p {
-  color: #ffffff;
+  color: #4a4233;
   margin-block: 0.75rem;
 }
 
 .prose-guide a {
-  color: #fcd34d;
+  color: #a16207;
   text-decoration: underline;
-  text-decoration-color: rgba(252, 211, 77, 0.35);
+  text-decoration-color: rgba(161, 98, 7, 0.35);
   text-underline-offset: 3px;
 }
 .prose-guide a:hover {
-  color: #fde68a;
-  text-decoration-color: #fde68a;
+  color: #854d0e;
+  text-decoration-color: #854d0e;
 }
 
 .prose-guide code {
   font-family: var(--font-geist-mono), ui-monospace, monospace;
-  background: #1a1612;
-  border: 1px solid #2b251c;
+  background: #f5ecd9;
+  border: 1px solid #e8dbb8;
   border-radius: 4px;
   padding: 1px 6px;
   font-size: 0.9em;
-  color: #fcd34d;
+  color: #854d0e;
 }
 
 .prose-guide ul {
   list-style: disc;
   padding-left: 1.5rem;
   margin-block: 0.5rem;
-  color: #ffffff;
+  color: #4a4233;
 }
 .prose-guide ul li::marker {
-  color: #6b6557;
+  color: #b8a87a;
 }
 .prose-guide ul li {
   margin-block: 0.25rem;
@@ -68,54 +68,54 @@ body {
   list-style: decimal;
   padding-left: 1.5rem;
   margin-block: 0.5rem;
-  color: #ffffff;
+  color: #4a4233;
 }
 
 .prose-guide h2 {
   scroll-margin-top: 4rem;
   font-size: 1.5rem;
   font-weight: 700;
-  color: #ffffff;
+  color: #1a1610;
   margin-top: 3rem;
   margin-bottom: 0.75rem;
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid #2b251c;
+  border-bottom: 1px solid #e8dbb8;
   letter-spacing: -0.01em;
 }
 
 .prose-guide h3 {
   font-size: 1.05rem;
   font-weight: 600;
-  color: #ffffff;
+  color: #1a1610;
   margin-top: 1.5rem;
   margin-bottom: 0.25rem;
 }
 
 .prose-guide hr {
   border: none;
-  border-top: 1px solid #2b251c;
+  border-top: 1px solid #e8dbb8;
   margin-block: 2rem;
 }
 
 .callout {
-  background: rgba(252, 211, 77, 0.06);
-  border-left: 3px solid #fcd34d;
+  background: #fdf6e3;
+  border-left: 3px solid #d4a017;
   padding: 0.75rem 1rem;
   border-radius: 0 6px 6px 0;
   margin-block: 1rem;
-  color: #ffffff;
+  color: #3a3221;
 }
 .callout strong {
-  color: #fcd34d;
+  color: #854d0e;
 }
 
 .codeblock {
-  background: #0a0805;
-  border: 1px solid #2b251c;
+  background: #f5ecd9;
+  border: 1px solid #e8dbb8;
   border-radius: 8px;
   padding: 0.75rem 1rem;
   font-family: var(--font-geist-mono), ui-monospace, monospace;
   font-size: 0.9rem;
-  color: #fcd34d;
+  color: #854d0e;
   overflow-x: auto;
 }

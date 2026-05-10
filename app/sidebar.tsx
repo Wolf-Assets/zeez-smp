@@ -46,7 +46,7 @@ export function Sidebar({ sections }: { sections: Section[] }) {
           ZeeZ SMP Guide
         </span>
       </div>
-      <nav className="flex flex-col border-l border-amber-400/20 text-sm">
+      <nav className="flex flex-col border-l border-amber-200/70 text-sm">
         {sections.map((s) => {
           const isActive = s.id === active;
           return (
@@ -57,8 +57,8 @@ export function Sidebar({ sections }: { sections: Section[] }) {
               className={
                 "relative -ml-px py-1.5 pl-3 transition-colors " +
                 (isActive
-                  ? "border-l-2 border-amber-400 font-semibold text-amber-300"
-                  : "border-l-2 border-transparent text-zinc-500 hover:text-amber-300")
+                  ? "border-l-2 border-amber-500 font-semibold text-amber-800"
+                  : "border-l-2 border-transparent text-zinc-500 hover:text-amber-700")
               }
             >
               {s.label}

@@ -38,16 +38,16 @@ export default function Home() {
 function Header() {
   return (
     <header className="mb-8">
-      <div className="mb-3 flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-white0">
+      <div className="mb-3 flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-zinc-500">
         <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 px-2 py-0.5 text-emerald-400">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
           Online
         </span>
       </div>
-      <h1 className="text-3xl font-black tracking-tight text-black sm:text-4xl">
+      <h1 className="text-3xl font-black tracking-tight text-zinc-900 sm:text-4xl">
         ZeeZ SMP Player Guide
       </h1>
-      <p className="mt-2 text-zinc-400">
+      <p className="mt-2 text-zinc-600">
         Everything you need to install the modpack, connect to the server, and
         get plugged into the community.
       </p>
@@ -77,7 +77,7 @@ function Whitelist() {
           href="https://forms.gle/769L7zndCqrqzpRz9"
           target="_blank"
           rel="noopener noreferrer"
-          className="break-all font-mono text-sm text-white underline decoration-white/40 underline-offset-2 hover:decoration-white"
+          className="break-all font-mono text-sm text-emerald-700 underline decoration-emerald-700/40 underline-offset-2 hover:decoration-emerald-700"
         >
           forms.gle/769L7zndCqrqzpRz9
         </a>
@@ -110,7 +110,7 @@ function Install() {
         <a href={MODPACK_URL} className="font-semibold">
           ↓ ZeeZ SMP {MODPACK_VERSION}.mrpack
         </a>{" "}
-        <span className="text-sm text-white0">(~113 MB)</span>
+        <span className="text-sm text-zinc-500">(~113 MB)</span>
       </p>
 
       <h3>3. Add it as a new instance</h3>
@@ -118,7 +118,7 @@ function Install() {
       <ol>
         <li>
           Click <code>+ Add Instance</code>
-          <figure className="my-3 overflow-hidden rounded-lg border border-amber-400/20">
+          <figure className="my-3 overflow-hidden rounded-lg border border-amber-200/70">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/modrinth-add-instance.png"
@@ -129,7 +129,7 @@ function Install() {
         </li>
         <li>
           Choose <code>Install modpack</code>
-          <figure className="my-3 overflow-hidden rounded-lg border border-amber-400/20">
+          <figure className="my-3 overflow-hidden rounded-lg border border-amber-200/70">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/modrinth-install-modpack.png"
@@ -140,7 +140,7 @@ function Install() {
         </li>
         <li>
           Click <code>Import modpack</code>
-          <figure className="my-3 overflow-hidden rounded-lg border border-amber-400/20">
+          <figure className="my-3 overflow-hidden rounded-lg border border-amber-200/70">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/modrinth-import-modpack.png"
@@ -152,7 +152,7 @@ function Install() {
         <li>
           Pick the <code>ZeeZ-SMP-{MODPACK_VERSION}.mrpack</code> you just
           downloaded
-          <figure className="my-3 overflow-hidden rounded-lg border border-amber-400/20">
+          <figure className="my-3 overflow-hidden rounded-lg border border-amber-200/70">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/modrinth-file-picker.png"
@@ -166,7 +166,7 @@ function Install() {
           warning. Modrinth shows this for any modpack that wasn&apos;t
           uploaded to their site — our pack is hosted separately, so this is
           expected.
-          <figure className="my-3 overflow-hidden rounded-lg border border-amber-400/20">
+          <figure className="my-3 overflow-hidden rounded-lg border border-amber-200/70">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/modrinth-install-anyway.png"
@@ -178,7 +178,7 @@ function Install() {
         <li>
           Wait for the download to finish — ~400 mods, a few minutes on a
           decent connection.
-          <figure className="my-3 overflow-hidden rounded-lg border border-amber-400/20">
+          <figure className="my-3 overflow-hidden rounded-lg border border-amber-200/70">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/modrinth-downloading.png"
@@ -194,7 +194,7 @@ function Install() {
         The pack needs at least <strong>5.5 GB of RAM</strong> to run
         smoothly. After install, open the instance, click the settings gear:
       </p>
-      <figure className="my-3 overflow-hidden rounded-lg border border-amber-400/20">
+      <figure className="my-3 overflow-hidden rounded-lg border border-amber-200/70">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/modrinth-settings-gear.png"
@@ -207,7 +207,7 @@ function Install() {
         <code>Custom memory allocation</code> → set it to{" "}
         <strong>5888 MB</strong> (or higher if you have RAM to spare):
       </p>
-      <figure className="my-3 overflow-hidden rounded-lg border border-amber-400/20">
+      <figure className="my-3 overflow-hidden rounded-lg border border-amber-200/70">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/modrinth-memory.png"
@@ -238,7 +238,7 @@ function Connect() {
           The server might already be in your list from the modpack. If it is,
           select it and click <code>Join Server</code>. If not, click{" "}
           <code>Add Server</code>.
-          <figure className="my-3 overflow-hidden rounded-lg border border-amber-400/20">
+          <figure className="my-3 overflow-hidden rounded-lg border border-amber-200/70">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/mc-multiplayer-buttons.png"
@@ -250,13 +250,13 @@ function Connect() {
         <li>
           Set Server Name to anything (e.g. <code>ZeeZ SMP</code>) and enter
           the address below as <code>Server Address</code>:
-          <div className="mt-2 flex items-center gap-2 rounded-lg border border-amber-400/20 bg-zinc-950 p-2">
-            <code className="flex-1 select-all font-mono text-amber-300">
+          <div className="mt-2 flex items-center gap-2 rounded-lg border border-amber-200/70 bg-amber-50 p-2">
+            <code className="flex-1 select-all font-mono text-amber-800">
               {SERVER_ADDRESS}
             </code>
             <CopyButton value={SERVER_ADDRESS} />
           </div>
-          <figure className="my-3 overflow-hidden rounded-lg border border-amber-400/20">
+          <figure className="my-3 overflow-hidden rounded-lg border border-amber-200/70">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/mc-edit-server-info.png"
@@ -380,7 +380,7 @@ function Mods() {
         <div key={c.name}>
           <h3>{c.name}</h3>
           <p>{c.desc}</p>
-          <p className="text-sm text-white0">
+          <p className="text-sm text-zinc-500">
             Examples:{" "}
             {c.examples.map((e, i) => (
               <span key={e}>
@@ -416,12 +416,12 @@ function Channels() {
         {channels.map((c) => (
           <div
             key={c.name}
-            className="grid grid-cols-1 gap-1 rounded-md border border-amber-400/20 bg-zinc-950/40 p-3 sm:grid-cols-[160px_1fr] sm:gap-4"
+            className="grid grid-cols-1 gap-1 rounded-md border border-amber-200/70 bg-amber-50/50 p-3 sm:grid-cols-[160px_1fr] sm:gap-4"
           >
-            <dt className="font-mono text-sm font-semibold text-amber-300">
+            <dt className="font-mono text-sm font-semibold text-amber-700">
               {c.name}
             </dt>
-            <dd className="text-sm text-white">{c.desc}</dd>
+            <dd className="text-sm text-zinc-700">{c.desc}</dd>
           </div>
         ))}
       </dl>
@@ -537,7 +537,7 @@ function Troubleshooting() {
 
 function Footer() {
   return (
-    <footer className="mt-16 border-t border-amber-400/20 pt-6 text-sm text-white0">
+    <footer className="mt-16 border-t border-amber-200/70 pt-6 text-sm text-zinc-500">
       <p>
         ZeeZ SMP Guide · Modpack by BoomBasticZeeZ · Server:{" "}
         <code>{SERVER_ADDRESS}</code>
